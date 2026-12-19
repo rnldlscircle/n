@@ -1,6 +1,426 @@
 {
-  "updated_at": "2026-12-18T20:14:30.460Z",
+  "updated_at": "2026-12-19T00:57:54.275Z",
   "articles": [
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "자동 거래는 규제 제외... 디파이 어디까지 허용되나[디지털자산법 대해부·끝]",
+      "url": "https://www.hankyung.com/article/202612164232i",
+      "summary": "",
+      "published": "Sat, 19 Dec 2026 08:00:02 +0900",
+      "scraped_at": "2026-12-19T00:57:46.756Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "\"이 동네 곧 뜹니다\"…남들보다 먼저 움직인 '핫플 감별사'",
+      "url": "https://www.hankyung.com/article/2026121894491",
+      "summary": "",
+      "published": "Sat, 19 Dec 2026 07:00:05 +0900",
+      "scraped_at": "2026-12-19T00:57:46.756Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "\"12월 지나면 늦어요\"…이렇게 해야 앉아서 돈 번다  [고정삼의 절세GPT]",
+      "url": "https://www.hankyung.com/article/2026121892196",
+      "summary": "",
+      "published": "Sat, 19 Dec 2026 07:00:02 +0900",
+      "scraped_at": "2026-12-19T00:57:46.756Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "'목욕탕, 그게 돈이 됩니다'…30대 청년의 '10억 베팅' 승부수 [권용훈의 직업불만족(族)]",
+      "url": "https://www.hankyung.com/article/202612040702i",
+      "summary": "",
+      "published": "Sat, 19 Dec 2026 06:00:02 +0900",
+      "scraped_at": "2026-12-19T00:57:46.756Z"
+    },
+    {
+      "source_id": "mk",
+      "source_name": "매일경제",
+      "category": "산업·기업 이슈",
+      "title": "트럼프 “핵추진잠수함, 적절한 시기에 올 것”",
+      "url": "https://www.mk.co.kr/news/politics/12238280",
+      "summary": "韓핵잠 질문에 “李대통령과 많은 성과” 김정은 거론하며 “남북 대화하면 좋은일” 시진핑과 AI 안전장치 필요성 “의견일치”도널드 트럼프 미국 대통령은 18일(현지시간) 이재명 대통..",
+      "published": "Sat, 19 Dec 2026 07:33:23 +09:00",
+      "scraped_at": "2026-12-19T00:57:49.439Z"
+    },
+    {
+      "source_id": "mk",
+      "source_name": "매일경제",
+      "category": "산업·기업 이슈",
+      "title": "[속보] 트럼프 “김정은과 내년 만날 수도”",
+      "url": "https://www.mk.co.kr/news/politics/12238242",
+      "summary": "",
+      "published": "Sat, 19 Dec 2026 06:29:57 +09:00",
+      "scraped_at": "2026-12-19T00:57:49.439Z"
+    },
+    {
+      "source_id": "mk",
+      "source_name": "매일경제",
+      "category": "산업·기업 이슈",
+      "title": "[속보] 트럼프 “김정은과의 관계 매우 좋다…한국에도 좋은 일”",
+      "url": "https://www.mk.co.kr/news/politics/12238235",
+      "summary": "도널드 트럼프 미국 대통령은 18일(현지시간) 내년 중 김정은 북한 국무위원장과 만날 수 있다고 밝혔다. 트럼프 대통령은 이날 미 플로리다주 팜비치의 마러라고 리조트에서 이재명 대..",
+      "published": "Sat, 19 Dec 2026 06:19:01 +09:00",
+      "scraped_at": "2026-12-19T00:57:49.439Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "[다음주 경제] 정부 내년 경제 전망은…한은 금융안정 점검도",
+      "url": "https://www.yna.co.kr/view/AKR20261218177800002",
+      "summary": "(서울·세종=연합뉴스) 이세원 한지훈 배영경 기자 = 다음주(21∼25일)에는 정부의 내년 경제정책방향이 윤곽을 드러낸다. 한국은행은 국내 금융...",
+      "published": "Sat, 19 Dec 2026 09:31:55 +0900",
+      "scraped_at": "2026-12-19T00:57:51.168Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "기보, 꼬마 과학자 양성·진로체험…지역 상생형 교육기부",
+      "url": "https://www.yna.co.kr/view/AKR20261218028300051",
+      "summary": "(부산=연합뉴스) 오수희 기자 = 기술보증기금은 국립부산과학관, 지역 과학 전문서점인 동주책방, 부산 서구 대신지역아동센터와 함께 지난 9월 3...",
+      "published": "Sat, 19 Dec 2026 09:00:07 +0900",
+      "scraped_at": "2026-12-19T00:57:51.168Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "[민선9기 서울] 유보화 성동구청장 \"성수·왕십리·마장 잇는 경제축 조성\"",
+      "url": "https://www.yna.co.kr/view/AKR20261218114600004",
+      "summary": "(서울=연합뉴스) 정준영 유한주 기자 = 유보화 서울 성동구청장은 \"성수동의 성장이 특정 지역에만 머물러서는 안 된다\"며 성수·왕십리·마장을 잇...",
+      "published": "Sat, 19 Dec 2026 09:00:05 +0900",
+      "scraped_at": "2026-12-19T00:57:51.168Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "한은 간부 \"지방 이전 안 된다는 게 아냐…일 잘할 곳이 서울\"",
+      "url": "https://www.yna.co.kr/view/AKR20261218171800002",
+      "summary": "(서울=연합뉴스) 한지훈 기자 = 장정수 한국은행 부총재보는 \"제대로 된 의견 수렴이나 사회적 공감대 없이 중앙은행을 이전하면, 시장에서는 정부...",
+      "published": "Sat, 19 Dec 2026 09:00:02 +0900",
+      "scraped_at": "2026-12-19T00:57:51.168Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "금융연 \"은행 건전성 4년 넘게 악화…중기 연체율 3.5배로\"",
+      "url": "https://www.yna.co.kr/view/AKR20261218173600002",
+      "summary": "(서울=연합뉴스) 이도흔 기자 = 국내 은행의 대출자산 건전성이 4년 넘게 악화하는 가운데 중소기업 대출 연체율이 3.5배 수준으로 높아진 것으...",
+      "published": "Sat, 19 Dec 2026 09:00:02 +0900",
+      "scraped_at": "2026-12-19T00:57:51.168Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "경남·부산은행 합병 추진에 들끓는 경남…연일 반대 목소리",
+      "url": "https://www.yna.co.kr/view/AKR20261218074300052",
+      "summary": "(창원=연합뉴스) 김선경 기자 = BNK금융지주가 경남은행과 부산은행 통합 추진을 공식화하면서 경남 각계가 연일 반대 목소리를 높인다.",
+      "published": "Sat, 19 Dec 2026 07:55:00 +0900",
+      "scraped_at": "2026-12-19T00:57:51.168Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "부산시민공원 인근 재개발구역서 또 오염토…정밀조사 명령",
+      "url": "https://www.yna.co.kr/view/AKR20261218123100051",
+      "summary": "(부산=연합뉴스) 김재홍 기자 = 부산시민공원 인근 대규모 재개발 구역에서 토양 오염 사례가 이어지고 있다.",
+      "published": "Sat, 19 Dec 2026 07:44:57 +0900",
+      "scraped_at": "2026-12-19T00:57:51.168Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "부산교육청, 학원·개인과외서 성범죄자 취업제한 위반 2건 적발",
+      "url": "https://www.yna.co.kr/view/AKR20261218080100051",
+      "summary": "(부산=연합뉴스) 민영규 기자 = 성범죄로 확정판결을 받고도 부산지역 아동·청소년 기관에서 근무하는 사례가 2건 적발됐다.",
+      "published": "Sat, 19 Dec 2026 07:30:01 +0900",
+      "scraped_at": "2026-12-19T00:57:51.168Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "\"중국 바이오의약품 시장, 2029년까지 연평균 16.1% 급성장\"",
+      "url": "https://www.yna.co.kr/view/AKR20261218158700017",
+      "summary": "(서울=연합뉴스) 김승욱 기자 = 중국의 바이오의약품 시장이 2029년까지 연평균 16.1%의 성장률을 기록하며 급성장할 것이라는 전망이 나왔다...",
+      "published": "Sat, 19 Dec 2026 07:30:00 +0900",
+      "scraped_at": "2026-12-19T00:57:51.168Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "\"JP모건 내년 7월 PQC 전환 목표\"…사이버보안주 줄상승",
+      "url": "https://www.yna.co.kr/view/AKR20261219014800009",
+      "summary": "(서울=연합뉴스) 정주호 기자 = 미국 최대 은행 JP모건 체이스가 내년 7월 1일까지 양자컴퓨터 공격에도 견디도록 설계된 양자내성암호(PQC)...",
+      "published": "Sat, 19 Dec 2026 07:13:52 +0900",
+      "scraped_at": "2026-12-19T00:57:51.168Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "[인터뷰] \"반도체 초호황 '28년까지\"…'韓르네상스' 모간스탠리 보고서 공동저자",
+      "url": "https://www.yna.co.kr/view/AKR20261218085900008",
+      "summary": "(서울=연합뉴스) 정회인 기자 = \"한국 경제에 대해 낙관적이라기보다 오히려 보수적으로 보고 있습니다. 낙관적으로 본다면 내년 경제성장률은 4%...",
+      "published": "Sat, 19 Dec 2026 07:00:07 +0900",
+      "scraped_at": "2026-12-19T00:57:51.168Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "[금주핫템] 쌍용C&B '코디 겨울에디션'·파타고니아 '스노우 컬렉션'",
+      "url": "https://www.yna.co.kr/view/AKR20261218142800030",
+      "summary": "▲ 생활위생 전문 기업 쌍용C&amp;B는 겨울철 감성의 디자인을 입힌 '코디 내추럴 겨울에디션' 미용티슈를 출시했다. 제품은 100% 천연펄프...",
+      "published": "Sat, 19 Dec 2026 07:00:03 +0900",
+      "scraped_at": "2026-12-19T00:57:51.168Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "[신상잇슈] 동원F&B '페이스 브이 이지샷'·해태 '오예스 빅위시케이크'",
+      "url": "https://www.yna.co.kr/view/AKR20261218087000030",
+      "summary": "▲ 동원F&amp;B의 이너뷰티 브랜드 '뷰틱'은 인플루언서 김무비와 공동 개발한 액상 스틱형 제품 '페이스 브이 이지 샷'을 출시했다.",
+      "published": "Sat, 19 Dec 2026 07:00:01 +0900",
+      "scraped_at": "2026-12-19T00:57:51.168Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "어린이 장난감에 어른들 '오픈런'…치이카와 열풍에 업계 '들썩'",
+      "url": "https://www.yna.co.kr/view/AKR20261218156400030",
+      "summary": "(서울=연합뉴스) 홍국기 정수연 김세린 김수연 기자 = 일본 인기 캐릭터 '치이카와'(국내명 먼작귀) 열풍이 식품·외식업계부터 편의점과 백화점에...",
+      "published": "Sat, 19 Dec 2026 06:31:02 +0900",
+      "scraped_at": "2026-12-19T00:57:51.168Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "한겨울에도 아이스크림 케이크 인기…1만원대 제품 조기 완판",
+      "url": "https://www.yna.co.kr/view/AKR20261218123000030",
+      "summary": "(서울=연합뉴스) 김세린 기자 = 크리스마스를 앞둔 한겨울에도 아이스크림 케이크가 인기를 끌고 있다.",
+      "published": "Sat, 19 Dec 2026 06:30:01 +0900",
+      "scraped_at": "2026-12-19T00:57:51.168Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "[부동산캘린더] 남한산성입구역 한신더휴 아르크엘 등 전국 3천900가구 분양",
+      "url": "https://www.yna.co.kr/view/AKR20261218152500003",
+      "summary": "(세종=연합뉴스) 오진송 기자 = 다음 주에는 전국에서 4천가구가량이 공급된다.",
+      "published": "Sat, 19 Dec 2026 06:01:00 +0900",
+      "scraped_at": "2026-12-19T00:57:51.168Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "주유소 기름값 31주째 하락…서울 5주 연속 평균 1천800원대",
+      "url": "https://www.yna.co.kr/view/AKR20261218153700003",
+      "summary": "(서울=연합뉴스) 송정은 기자 = 전국 주유소 기름값이 31주 연속 하락했다. 서울 휘발유 평균 가격은 5주 연속 1천800원대를 기록했다.",
+      "published": "Sat, 19 Dec 2026 06:00:00 +0900",
+      "scraped_at": "2026-12-19T00:57:51.168Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "李대통령,한은에 \"지방이전 협조해야…정책독립, 예외근거 아냐\"",
+      "url": "https://www.yna.co.kr/view/AKR20261219005200001",
+      "summary": "(마이애미=연합뉴스) 임형섭 기자 = 미국을 방문 중인 이재명 대통령은 18일(현지시간) 한국은행 임직원들이 본점 지방 이전에 반발하는 것과 관...",
+      "published": "Sat, 19 Dec 2026 05:47:32 +0900",
+      "scraped_at": "2026-12-19T00:57:51.168Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
+      "summary": "The US Securities and Exchange Commission finalized a measure Friday to scrap a decades-old rule that ensured investors get the best possible price for their trades.",
+      "published": "Fri, 18 Dec 2026 23:14:46 GMT",
+      "scraped_at": "2026-12-19T00:57:51.496Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI’s Year in Review",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-19/wall-street-week-investable-cities-ai-year-in-review-video",
+      "summary": "This week, after the G20 Summit, questions about America’s reliability are getting harder to ignore. And, Tulsa’s economic comeback shows why rebuilding struggling cities takes more than capital alone. Plus, what does America’s milk tea boom tell us about China’s consumer economy. Later, after anoth",
+      "published": "Sat, 19 Dec 2026 00:12:55 GMT",
+      "scraped_at": "2026-12-19T00:57:51.496Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Sanofi-Backed Biotech Diagonal Therapeutics Files for US IPO",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/sanofi-backed-biotech-diagonal-therapeutics-files-for-us-ipo",
+      "summary": "Diagonal Therapeutics Inc. filed for a US initial public offering, positioning the drug developer to potentially be among the first listings slated for the new year.",
+      "published": "Fri, 18 Dec 2026 23:56:31 GMT",
+      "scraped_at": "2026-12-19T00:57:51.496Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Soldier Found Guilty of Wire Fraud in Maduro Betting Case",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/soldier-found-guilty-of-wire-fraud-in-maduro-betting-case",
+      "summary": "A US soldier who made bets on Polymarket tied to the capture of then-Venezuelan President Nicolás Maduro was found guilty of wire fraud and acquitted of other charges in the first criminal trial over alleged insider trading on a prediction market.",
+      "published": "Fri, 18 Dec 2026 22:42:28 GMT",
+      "scraped_at": "2026-12-19T00:57:51.496Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/mangione-gets-35-years-for-killing-healthcare-ceo-video",
+      "summary": "Luigi Mangione was sentenced to 35 years in federal prison for killing UnitedHealthcare CEO Brian Thompson, in an act that the judge said was an “ideological assassination” designed to send a message about the healthcare system. Molly Smith has more (Source: Bloomberg)",
+      "published": "Fri, 18 Dec 2026 23:28:20 GMT",
+      "scraped_at": "2026-12-19T00:57:51.496Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Mark Walter Insurers Hit by Downgrades From Credit Rater AM Best",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/mark-walter-s-insurers-get-credit-ratings-downgraded-by-am-best",
+      "summary": "AM Best downgraded credit ratings of Mark Walter’s life insurers after analysts grew concerned about the pace of the sports mogul’s efforts to unwind billions of dollars of loans the firms funded to his other businesses.",
+      "published": "Fri, 18 Dec 2026 22:19:41 GMT",
+      "scraped_at": "2026-12-19T00:57:51.496Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Michaels CEO on Seasonal Crafts and Analog Experiences",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/michaels-ceo-on-seasonal-crafts-and-analog-experiences-video",
+      "summary": "Michaels CEO David Boone said seasonal craft sales are up 20% as consumers embrace an “analog lifestyle” and seek to reduce screen time. He described the shift, which has been developing for roughly 18 months, as an ongoing trend, with Gen Z and younger consumers among the fastest-growing age groups",
+      "published": "Fri, 18 Dec 2026 23:15:50 GMT",
+      "scraped_at": "2026-12-19T00:57:51.496Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Paul Dergarabedian on Box Office Outlook for “Dunesday”",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/paul-dergarabedian-on-box-office-outlook-for-dunesday-video",
+      "summary": "Paul Dergarabedian, Rentrak’s Marketplace Trends Head, says the release of Dune: Part Three and Avengers: Doomsday could produce the biggest domestic movie-theater weekend ever. The films generated a combined $75 million in Thursday previews, according to Dergarabedian, topping the cited previous pr",
+      "published": "Fri, 18 Dec 2026 22:56:20 GMT",
+      "scraped_at": "2026-12-19T00:57:51.496Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Gopuff CEO on Partnership With Influencer IShowSpeed",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/gopuff-ceo-on-partnership-with-influencer-ishowspeed-video",
+      "summary": "Gopuff Co-Founder and Co-CEO Yakir Gola discusses the company’s partnership with streamer IShowSpeed and sneaker brand Balun to launch a $60 shoe line in the U.S. through GoPuff’s app and website. GoPuff is the retailer of record, using its fulfillment centers, delivery network, technology and custo",
+      "published": "Fri, 18 Dec 2026 22:50:14 GMT",
+      "scraped_at": "2026-12-19T00:57:51.496Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Closing Out 2026, Riding Out Volatility, ‘Cash-Maxxxing’",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-money-12-18-2026-video",
+      "summary": "Bloomberg Money takes the pulse of your financial life, powered by the reporting of our global newsroom. Today's guests: Morgan Stanley Wealth Management CIO Lisa Shalett and Datatrek Research Co-Founder Nick Colas. (Source: Bloomberg)",
+      "published": "Fri, 18 Dec 2026 22:37:50 GMT",
+      "scraped_at": "2026-12-19T00:57:51.496Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Goldman’s Top Analysts on Why They Expect Lower Inflation in 2027",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-top-analysts-on-why-they-expect-lower-inflation-in-2027",
+      "summary": "On this episode of the Odd Lots podcast, Goldman Sachs Chief Economist Jan Hatzius and Chief US Equity Strategist Ben Snider join Joe Weisenthal and Tracy Alloway to share their forecast for 2027 and why they see a much lower inflation.  (Source: Bloomberg)",
+      "published": "Fri, 18 Dec 2026 22:25:39 GMT",
+      "scraped_at": "2026-12-19T00:57:51.496Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Magnolia Bakery's Recipe for Success",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/magnolia-bakery-s-recipe-for-success-video",
+      "summary": "Magnolia Bakery CEO Nathan Louer discusses the company's franchise business model and growth strategy with Romaine Bostick on \"Bloomberg The Close.\" (Source: Bloomberg)",
+      "published": "Fri, 18 Dec 2026 22:17:14 GMT",
+      "scraped_at": "2026-12-19T00:57:51.496Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Japan's Trillion Dollar Asset Manager: Masters in Business with Shawn Lytle",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/masters-in-business-with-shawn-lytle-video",
+      "summary": "Barry speaks with Shawn Lytle, CEO of Nomura Asset Management International. They discuss his early career in sports management, leading Nomura's purchase of Macquarie, and steering the firm as it nears $1 trillion in assets under management, and how working abroad compares to the US. (Source: Bloom",
+      "published": "Fri, 18 Dec 2026 22:01:08 GMT",
+      "scraped_at": "2026-12-19T00:57:51.496Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Anthropic Surges 13% to Record High as Wall Street Extends Three-Day Rally | Closing Bell",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/anthropic-surges-13-to-record-high-closing-bell-video",
+      "summary": "Comprehensive cross-platform coverage of the U.S. market close on Bloomberg Television, Bloomberg Radio, and YouTube with Romaine Bostick, Alexis Christoforous, and Tim Stenovec. (Source: Bloomberg)",
+      "published": "Fri, 18 Dec 2026 21:42:43 GMT",
+      "scraped_at": "2026-12-19T00:57:51.496Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Goldman’s Chief Economist on Navigating Volatility",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-chief-economist-on-navigating-volatility-video",
+      "summary": "On this episode of the Odd Lots podcast, Goldman Sachs Chief Economist Jan Hatzius and Chief US Equity Strategist Ben Snider join Joe Weisenthal and Tracy Alloway to unpack how they make market predictions in an age of uncertainty. (Source: Bloomberg)",
+      "published": "Fri, 18 Dec 2026 21:29:36 GMT",
+      "scraped_at": "2026-12-19T00:57:51.496Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Wall Street Playbooks Unravel in Year of Reversals, Rotations",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-playbooks-unravel-in-year-of-reversals-rotations",
+      "summary": "Wall Street is ending another nerve-racking week on a high, with a powerful rebound in stocks doing little to dispel the uncertainty over how to make money in markets heading into 2027.",
+      "published": "Fri, 18 Dec 2026 21:23:53 GMT",
+      "scraped_at": "2026-12-19T00:57:51.496Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "What It Takes to Mint Millionaire Entrepreneurs",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/what-it-takes-to-mint-millionaire-entrepreneurs-video",
+      "summary": "Bloomberg’s Ben Steverman joins Scarlet Fu and Tom Keene on “Bloomberg Money.” Fewer than 4% of Americans take a chance on starting a company, according to research from prominent economists. (Source: Bloomberg)",
+      "published": "Fri, 18 Dec 2026 21:19:08 GMT",
+      "scraped_at": "2026-12-19T00:57:51.496Z"
+    },
     {
       "source_id": "hankyung",
       "source_name": "한국경제",
